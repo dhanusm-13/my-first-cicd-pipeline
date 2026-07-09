@@ -26,6 +26,7 @@ jobs:
       run: |
         pip install pytest
 
+<<<<<<< HEAD
       name: Python Testing Pipeline
 
 # Trigger the pipeline on every push to the main branch
@@ -53,13 +54,22 @@ jobs:
     - name: Install dependencies
       run: |
         pip install pytest
+      
+      # ADD THIS STEP HERE TO DEBUG:
+    - name: List files in directory
+      run: |
+        ls -la
+=======
+>>>>>>> faf0b5a7325cda7f03f2d978cdb4087367e6cf41
+    # Step 4: Run the test suite
+    - name: Run automated tests
+      run: |
+        pytest
+<<<<<<< HEAD
 
     # Step 4: Run the test suite
     - name: Run automated tests
       run: |
         pytest
-
-    # Step 4: Run the test suite
-    - name: Run automated tests
-      run: |
-        pytest
+=======
+>>>>>>> faf0b5a7325cda7f03f2d978cdb4087367e6cf41
